@@ -1,12 +1,14 @@
 HTTP/2 200 
-date: Thu, 18 Jun 2026 16:17:43 GMT
+date: Fri, 10 Jul 2026 15:56:04 GMT
 content-type: application/vnd.oci.image.index.v1+json
 content-length: 1609
-docker-content-digest: sha256:72269bec9093da6803ded972b35fbc0a0221c2bb45792fc153747b3dd6382f32
+docker-content-digest: sha256:814ba20150f5dc13afbc1a3289f0ff4bc3c15c5fa30915d2dc0df3cce04de9fb
 docker-distribution-api-version: registry/2.0
-etag: "sha256:72269bec9093da6803ded972b35fbc0a0221c2bb45792fc153747b3dd6382f32"
+etag: "sha256:814ba20150f5dc13afbc1a3289f0ff4bc3c15c5fa30915d2dc0df3cce04de9fb"
+docker-ratelimit-source: 13.83.161.82
+x-ratelimit-limit: 100;w=3600
+ratelimit-limit: 100;w=3600
+x-ratelimit-remaining: 99;w=3600
+ratelimit-remaining: 99;w=3600
 strict-transport-security: max-age=31536000
-ratelimit-limit: 100;w=21600
-ratelimit-remaining: 90;w=21600
-docker-ratelimit-source: 172.214.45.244
 
