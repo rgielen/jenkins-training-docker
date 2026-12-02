@@ -134,6 +134,7 @@ RUN jenkins-plugin-cli --plugins ansicolor \
                                  pipeline-maven \
                                  rebuild \
                                  role-strategy \
+                                 sonar \
                                  ssh-agent \
                                  ssh-steps \
                                  versioncolumn \
